@@ -1,0 +1,227 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Master Thesis Template - APA 7 Style %
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass[
+    stu,
+    12pt,
+    a4paper,
+    donotrepeattitle,
+    floatsintext
+    ]{apa7}
+
+%%%%%%%%%%%%%%%%%%%%
+% Encoding & Fonts %
+%%%%%%%%%%%%%%%%%%%%
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+
+% Font to be modified as you like
+% \usepackage{fontspec}
+% \setmainfont{Arial}
+
+\usepackage{setspace}
+\doublespacing
+
+%%%%%%%%%%%%%%%%%%%
+% Page formatting %
+%%%%%%%%%%%%%%%%%%%
+
+\usepackage{setspace}
+\doublespacing
+
+\usepackage{geometry}
+
+\geometry{
+    left=2.5cm,
+    right=2.5cm,
+    top=2.5cm,
+    bottom=2.5cm
+    }
+
+%%%%%%%%%%%%%%%%%%%
+% Useful packages %
+%%%%%%%%%%%%%%%%%%%
+
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{csquotes}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{float}
+\usepackage{appendix}
+\usepackage{hyperref}
+\usepackage{xcolor}
+
+\usepackage{ragged2e}
+\usepackage{microtype}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    citecolor=black,
+    urlcolor=blue
+    }
+
+%%%%%%%%%%%%%%%%%%%%
+% Bibliography     %
+%%%%%%%%%%%%%%%%%%%%
+
+\usepackage[
+    style=apa,
+    backend=biber,
+    sortcites=true,
+    sorting=nyt
+    ]{biblatex}
+
+\DeclareLanguageMapping{english}{english-apa}
+\addbibresource{references.bib}
+
+%%%%%%%%%%%%%%%%%%%%%
+% Title information %
+%%%%%%%%%%%%%%%%%%%%%
+
+\title{Title of the Master Thesis}
+
+\shorttitle{Short Thesis Title}
+
+\authorsnames{Your Name}
+
+\authorsaffiliations{Department of Psychology, University Name}
+
+\course{Master Thesis}
+
+\professor{Supervisor: Ladislas Nalborczyk}
+
+\duedate{\today}
+
+\authornote{
+    Correspondence concerning this thesis should be addressed to Your Name, 
+    Department of Psychology, University Name. 
+    Email: \href{mailto:your.email@university.edu}{your.email@university.edu}
+    }
+
+%%%%%%%%%%%%%%%%%%%%
+% Abstract         %
+%%%%%%%%%%%%%%%%%%%%
+
+\abstract{...}
+
+\keywords{...}
+
+%%%%%%%%%%%%%%%%%%%%
+% Document begins  %
+%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+\maketitle
+
+\justifying
+
+%%%%%%%%%%%%%%%%%%%%
+% Table of contents %
+%%%%%%%%%%%%%%%%%%%%
+
+\newpage
+\tableofcontents
+\newpage
+
+%%%%%%%%%%%%%%%%%%%%
+% Main text        %
+%%%%%%%%%%%%%%%%%%%%
+
+\section{Introduction}
+
+The introduction should present the theoretical background, define the central research question, and motivate the hypotheses. In APA style, citations are usually written using author-date format. For example, one may write that time perception is shaped by both sensory and contextual factors \parencite{nalborczyk_distinct_2023}. Alternatively, \textcite{nalborczyk_distinct_2023} argued that temporal judgements depend on accumulated perceptual evidence.
+
+The final paragraph of the introduction should clearly state the aims of the thesis and the hypotheses.
+
+\section{Methods}
+
+\subsection{Participants}
+
+Describe the number of participants, relevant demographic information, inclusion and exclusion criteria, and ethical approval. For example: A total of 40 participants took part in the study. All participants reported normal or corrected-to-normal vision and provided written informed consent before the experiment.
+
+\subsection{Materials}
+
+Describe the stimuli, apparatus, software, questionnaires, or experimental setup used in the study.
+
+\subsection{Procedure}
+
+Describe the task and experimental procedure in sufficient detail to allow replication.
+
+\subsection{Data analysis}
+
+Describe preprocessing, exclusion criteria, statistical models, software, and packages. For example: Data were analysed using mixed-effects regression models. The dependent variable was response accuracy, and the main predictors were condition and trial type. Participant-specific random intercepts were included to account for repeated measurements.
+
+\section{Results}
+
+Report the results clearly and objectively. Avoid interpreting them too heavily in this section.
+
+\subsection{Behavioural results}
+
+The first analysis examined whether condition affected behavioural performance. Descriptive statistics are presented in Table~\ref{tab:descriptives}.
+
+\begin{table}[H]
+\centering
+\caption{Descriptive Statistics by Condition}
+\label{tab:descriptives}
+\begin{tabular}{lccc}
+\toprule
+Condition & Mean & SD & N \\
+\midrule
+Condition A & 1.24 & 0.32 & 40 \\
+Condition B & 1.48 & 0.41 & 40 \\
+Condition C & 1.36 & 0.37 & 40 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Additional analyses}
+
+Additional analyses can be reported here. Figures should be referenced in the text, as shown in Figure~\ref{fig:example}.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=.75\linewidth]{figures/lpl_logo.jpg}
+\caption{Example figure caption. Error bars represent standard errors of the mean.}
+\label{fig:example}
+\end{figure}
+
+\section{Discussion}
+
+The discussion should begin by summarising the main findings in relation to the hypotheses. Then, interpret the results in relation to the existing literature...
+
+\section{Conclusion}
+
+Briefly summarise the central contribution of the thesis. The conclusion should be concise and should not introduce major new ideas.
+
+%%%%%%%%%%%%%%
+% References %
+%%%%%%%%%%%%%%
+
+\newpage
+\printbibliography
+
+%%%%%%%%%%%%%%%%%%%%
+% Appendices       %
+%%%%%%%%%%%%%%%%%%%%
+
+\newpage
+\appendix
+
+\section{Some appendix}
+
+Additional questionnaires, task instructions, model specifications, or supplementary figures can be placed here.
+
+\newpage
+
+\section{Some other appendix}
+
+Additional analyses can be reported here if they are useful but not central to the main argument.
+
+\end{document}
